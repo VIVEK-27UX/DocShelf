@@ -1,0 +1,402 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9F0110000000000000000002 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9F0110000000000000000001 /* Assets.xcassets */; };
+		000000000000000000000008 /* DocShelfShare.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 000000000000000000000007 /* DocShelfShare.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		00000000000000000000000D /* DocShelfApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* DocShelfApp.swift */; };
+		00000000000000000000000E /* Browser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000002 /* Browser.swift */; };
+		00000000000000000000000F /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* Library.swift */; };
+		A10F00000000000000000005 /* WordDocumentText.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10F00000000000000000004 /* WordDocumentText.swift */; };
+		A10F00000000000000000007 /* PDFDocumentText.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10F00000000000000000006 /* PDFDocumentText.swift */; };
+		000000000000000000000010 /* Sheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000004 /* Sheets.swift */; };
+		000000000000000000000018 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000005 /* ShareViewController.swift */; };
+		A10F00000000000000000002 /* ImportPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10F00000000000000000001 /* ImportPanel.swift */; };
+		A10F00000000000000000003 /* ImportPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10F00000000000000000001 /* ImportPanel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		000000000000000000000029 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000028 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 00000000000000000000001C;
+			remoteInfo = DocShelfShare;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		000000000000000000000009 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				000000000000000000000008 /* DocShelfShare.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		9F0110000000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000001 /* DocShelfApp.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = DocShelfApp.swift; sourceTree = "<group>"; };
+		000000000000000000000002 /* Browser.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = Browser.swift; sourceTree = "<group>"; };
+		000000000000000000000003 /* Library.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
+		A10F00000000000000000004 /* WordDocumentText.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = WordDocumentText.swift; sourceTree = "<group>"; };
+		A10F00000000000000000006 /* PDFDocumentText.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = PDFDocumentText.swift; sourceTree = "<group>"; };
+		000000000000000000000004 /* Sheets.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = Sheets.swift; sourceTree = "<group>"; };
+		000000000000000000000005 /* ShareViewController.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		000000000000000000000006 /* DocShelf.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = DocShelf.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000007 /* DocShelfShare.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = DocShelfShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		00000000000000000000001D /* Info.plist */ = {isa = PBXFileReference; explicitFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00000000000000000000001E /* AppGroups.entitlements */ = {isa = PBXFileReference; explicitFileType = text.plist.entitlements; path = AppGroups.entitlements; sourceTree = "<group>"; };
+		000000000000000000000020 /* Info.plist */ = {isa = PBXFileReference; explicitFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		000000000000000000000021 /* AppGroups.entitlements */ = {isa = PBXFileReference; explicitFileType = text.plist.entitlements; path = AppGroups.entitlements; sourceTree = "<group>"; };
+		A10F00000000000000000001 /* ImportPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/ImportPanel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000012 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00000000000000000000001F /* DocShelf */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* DocShelfApp.swift */,
+				9F0110000000000000000001 /* Assets.xcassets */,
+				000000000000000000000002 /* Browser.swift */,
+				000000000000000000000003 /* Library.swift */,
+				A10F00000000000000000004 /* WordDocumentText.swift */,
+				A10F00000000000000000006 /* PDFDocumentText.swift */,
+				000000000000000000000004 /* Sheets.swift */,
+				00000000000000000000001D /* Info.plist */,
+				00000000000000000000001E /* AppGroups.entitlements */,
+			);
+			path = DocShelf;
+			sourceTree = "<group>";
+		};
+		000000000000000000000022 /* Share */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000005 /* ShareViewController.swift */,
+				000000000000000000000020 /* Info.plist */,
+				000000000000000000000021 /* AppGroups.entitlements */,
+			);
+			path = Share;
+			sourceTree = "<group>";
+		};
+		000000000000000000000023 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000006 /* DocShelf.app */,
+				000000000000000000000007 /* DocShelfShare.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000024 = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000001F /* DocShelf */,
+				000000000000000000000022 /* Share */,
+				A10F00000000000000000001 /* ImportPanel.swift */,
+				000000000000000000000023 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000014 /* DocShelf */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000000C /* Build configuration list for PBXNativeTarget "DocShelf" */;
+			buildPhases = (
+				000000000000000000000011 /* Sources */,
+				000000000000000000000012 /* Frameworks */,
+				000000000000000000000013 /* Resources */,
+				000000000000000000000009 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00000000000000000000002A /* PBXTargetDependency */,
+			);
+			name = DocShelf;
+			productName = DocShelf;
+			productReference = 000000000000000000000006 /* DocShelf.app */;
+			productType = "com.apple.product-type.application";
+		};
+		00000000000000000000001C /* DocShelfShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000017 /* Build configuration list for PBXNativeTarget "DocShelfShare" */;
+			buildPhases = (
+				000000000000000000000019 /* Sources */,
+				00000000000000000000001A /* Frameworks */,
+				00000000000000000000001B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DocShelfShare;
+			productName = DocShelfShare;
+			productReference = 000000000000000000000007 /* DocShelfShare.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000028 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					000000000000000000000014 = {
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+						};
+					};
+					00000000000000000000001C = {
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000027 /* Build configuration list for PBXProject "DocShelf" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000024;
+			productRefGroup = 000000000000000000000023 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000014 /* DocShelf */,
+				00000000000000000000001C /* DocShelfShare */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000013 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F0110000000000000000002 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000011 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000000D /* DocShelfApp.swift in Sources */,
+				00000000000000000000000E /* Browser.swift in Sources */,
+				00000000000000000000000F /* Library.swift in Sources */,
+				A10F00000000000000000005 /* WordDocumentText.swift in Sources */,
+				A10F00000000000000000007 /* PDFDocumentText.swift in Sources */,
+				000000000000000000000010 /* Sheets.swift in Sources */,
+				A10F00000000000000000002 /* ImportPanel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000019 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000018 /* ShareViewController.swift in Sources */,
+				A10F00000000000000000003 /* ImportPanel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		00000000000000000000002A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 00000000000000000000001C /* DocShelfShare */;
+			targetProxy = 000000000000000000000029 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000000A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = DocShelf/AppGroups.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6D6PXA82LR;
+				INFOPLIST_FILE = DocShelf/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.docshelf.filemanager;
+				PRODUCT_NAME = DocShelf;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		00000000000000000000000B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = DocShelf/AppGroups.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6D6PXA82LR;
+				INFOPLIST_FILE = DocShelf/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.docshelf.filemanager;
+				PRODUCT_NAME = DocShelf;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		000000000000000000000015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Share/AppGroups.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6D6PXA82LR;
+				INFOPLIST_FILE = Share/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.docshelf.filemanager.share;
+				PRODUCT_NAME = DocShelfShare;
+				SKIP_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		000000000000000000000016 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Share/AppGroups.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6D6PXA82LR;
+				INFOPLIST_FILE = Share/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.docshelf.filemanager.share;
+				PRODUCT_NAME = DocShelfShare;
+				SKIP_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		000000000000000000000025 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		000000000000000000000026 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000000C /* Build configuration list for PBXNativeTarget "DocShelf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000A /* Debug */,
+				00000000000000000000000B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000017 /* Build configuration list for PBXNativeTarget "DocShelfShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000015 /* Debug */,
+				000000000000000000000016 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000027 /* Build configuration list for PBXProject "DocShelf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000025 /* Debug */,
+				000000000000000000000026 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000028 /* Project object */;
+}
